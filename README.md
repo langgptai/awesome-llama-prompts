@@ -10,7 +10,7 @@ The [Llama](https://github.com/meta-llama/llama) model is an Open Foundation and
 In this repository, you will find a variety of prompts that can be used with Llama. We encourage you to [add your own prompts](https://github.com/langgptai/awesome-llama-prompts/edit/main/README.md) to the list, and to use Llama to generate new prompts as well.
 
 For Chinese you can find:
-* [Llama-Chinese](https://github.com/LlamaFamily/Llama-Chinese) Llama中文社区，最好的中文Llama大模型，完全开源可商用 
+* [Llama-Chinese](https://github.com/LlamaChinese/Llama-Chinese) Llama中文社区，最好的中文Llama大模型，完全开源可商用 
 * [Llama2 提示词结构与编写指南](articles/llama_prompting.md)
 
 ## Content
@@ -344,6 +344,6 @@ Below is an instruction that describes a task, paired with an input that provide
 
 ## Reference
 * https://huggingface.co/blog/llama2#how-to-prompt-llama-2
-* https://github.com/meta-llama/llama-recipes/blob/main/recipes/quickstart/Prompt_Engineering_with_Llama_2.ipynb
+* https://github.com/meta-llama/llama-cookbook/blob/main/recipes/quickstart/Prompt_Engineering_with_Llama_2.ipynb
 * https://developer.ibm.com/tutorials/awb-prompt-engineering-llama-2/
 * https://www.reddit.com/r/LocalLLaMA/comments/155po2p/get_llama_2_prompt_format_right/
