@@ -33,6 +33,8 @@ For Chinese you can find:
 
 ## How to Prompt Llama 4
 
+> **2026-11 note**: Meta has not released a new Llama since Llama 4; its 2026 models ship under the **Muse** name. **Muse Spark Open** (Oct 15, 2026) is Meta's first open-weight Muse model: an 816B-total / 42B-active MoE, natively multimodal input (text, image, video, audio), 1M context, released under the custom Muse Model License (not an OSI license; hosted services above a revenue threshold have extra terms and a "Built with" label is required) — weights on [Hugging Face](https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B). The Llama 4 template below does not apply to Muse; use the chat template shipped with the Muse weights.
+
 > Added 2026-08. Llama 4 (Scout 17B×16E, 10M context; Maverick 17B×128E, 1M context) is Meta's current open-weight, natively multimodal generation — as of Aug 2026 Meta lists Llama 4 as the latest release; no Llama 5 has shipped. Official reference: [Llama 4 model cards & prompt formats](https://developer.meta.com/ai/docs/model-cards-and-prompt-formats/llama4/).
 
 The header tokens changed from Llama 3 (`<|start_header_id|>` → `<|header_start|>`, `<|eot_id|>` → `<|eot|>`):
